@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --ld-emerald: #0F5B46;
+    --ld-deep: #0B3D32;
+    --ld-gold: #D6B45C;
+    --ld-charcoal: #111714;
+    --ld-ivory: #F5F1E7;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Thai', system-ui, -apple-system, sans-serif;
+    background-color: var(--ld-charcoal);
+    color: var(--ld-ivory);
+    margin: 0;
+  }
+
+  .font-display {
+    font-family: 'Playfair Display', 'Noto Sans Thai', serif;
+  }
+}
+
+/* Luxury subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(11, 61, 50, 0.25);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(214, 180, 92, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(214, 180, 92, 0.6);
+}
+
+@keyframes gold-shimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.text-gold-shimmer {
+  background: linear-gradient(
+    110deg,
+    #b69238 0%,
+    #f6e29c 30%,
+    #d6b45c 55%,
+    #fff4cc 75%,
+    #b69238 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gold-shimmer 5s linear infinite;
+}
+
+.luxury-card {
+  background: linear-gradient(145deg, rgba(17, 29, 24, 0.92), rgba(11, 24, 19, 0.96));
+  border: 1px solid rgba(214, 180, 92, 0.18);
+  box-shadow: 0 12px 32px -8px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
